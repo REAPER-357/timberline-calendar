@@ -148,7 +148,8 @@
     <!-- TOP HEADER (no credit on the main page) -->
     <header class="app-header sticky top-0 z-30 backdrop-blur-md border-b line px-4 pb-3 flex items-center justify-between">
         <div class="flex items-center space-x-3 min-w-0">
-            <div class="w-9 h-9 rounded-xl accent-bg flex items-center justify-center font-bold shadow-sm flex-shrink-0">
+            <img id="appLogo" src="small-icon.png" alt="" class="w-9 h-9 rounded-xl object-cover shadow-sm flex-shrink-0" onerror="this.classList.add('hidden');document.getElementById('appLogoFallback').classList.remove('hidden')">
+            <div id="appLogoFallback" class="hidden w-9 h-9 rounded-xl accent-bg items-center justify-center font-bold shadow-sm flex-shrink-0">
                 <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-calendar-days"/></svg>
             </div>
             <div class="min-w-0">
@@ -377,6 +378,7 @@
     <!-- SETTINGS MODAL -->
     <div id="settingsModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 hidden" data-modal>
         <div class="panel-bg w-full max-w-md rounded-3xl p-5 border line shadow-2xl space-y-3.5 max-h-[90vh] overflow-y-auto no-scrollbar relative">
+            <img src="icon.png" alt="Timberline Calendar" class="block mx-auto w-28 h-28 rounded-3xl object-cover shadow-lg" onerror="this.classList.add('hidden')">
             <div class="flex items-center justify-between">
                 <h3 class="text-base font-bold txt-main">Calendar Settings</h3>
                 <button class="closeModalBtn txt-muted hover:opacity-70 text-lg" aria-label="Close"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-xmark"/></svg></button>

@@ -1,13 +1,15 @@
 // Timberline Calendar service worker. Local files only: no CDN.
 // Bump CACHE_NAME whenever you change any cached file so old copies are replaced.
-const CACHE_NAME = 'timberline-calendar-v3.0';
+const CACHE_NAME = 'timberline-calendar-v3.1';
 
 const CORE_ASSETS = [
   './',
   './index.html',
   './css/app.css',
   './assets/libs/xlsx.full.min.js',
-  './manifest.json'
+  './manifest.json',
+  './icon.png',
+  './small-icon.png'
 ];
 
 // Install: pre-cache the app shell. A missing optional file (e.g. manifest) won't block install.
